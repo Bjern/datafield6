@@ -1,0 +1,8 @@
+# Player profile IDs (one per line)
+# Lines starting with # are comments and will be ignored
+# Get player IDs from Tracker.gg profile URLs
+# Example: https://api.tracker.gg/api/v2/bf6/standard/profile/ign/3018523426
+
+2018523426
+1234567890
+9876543210
